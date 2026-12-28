@@ -1,0 +1,38 @@
+# 密钥和本地配置
+.env
+.env.*
+!.env.example
+
+# Python 运行缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 虚拟环境
+.venv/
+venv/
+
+# 运行时数据：任务 JSON、日志、报告、沙箱副本
+data/
+logs/
+*.log
+*.pid
+*.tmp
+
+# 手动启动靶场时可能生成的本地数据库和上传目录
+targets/**/shop.db
+targets/**/uploads/
+targets/**/plugins/
+
+# 发布临时目录
+.publish/
+
+# 操作系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+

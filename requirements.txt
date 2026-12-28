@@ -1,0 +1,9 @@
+fastapi==0.163.2
+uvicorn==0.55.0
+langgraph==1.2.25
+openai==2.54.0
+pydantic==2.14.4
+python-dotenv==1.2.4
+python-multipart==0.0.34
+requests==2.34.2
+httpx==0.29.0
